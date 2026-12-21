@@ -14,8 +14,7 @@ To write a Python program using **NumPy** that finds the indices where elements 
 
 ## 🧾 Program
 
-## 🧾 Program
-```python
+
 import numpy as np
 
 # Define two NumPy arrays with the same shape
